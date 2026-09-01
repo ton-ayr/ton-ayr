@@ -1,12 +1,12 @@
 # Olá 👋, eu sou Ayrton Cesar (Ton)
-### Suporte N2 | Analista de Dados | Estudante de Programação
+### Suporte N2 | Analista de Dados | Estudante de Programação e Eng de IA aplicada
 
 ---
 
 ### 👨🏻‍💻 Sobre mim
 
-- 💡 Atuo como **Suporte N2**, lidando com operações críticas e análise de informações.
-- 🌱 Atualmente aprimorando minhas habilidades em Programação Orientada a Objetos (POO) com **Node.js** e **Python**.
+- 💡 Atuo como **Suporte N2 Sênior**, lidando com operações críticas, integrações e análise avançada de informações.
+- 🌱 Desenvolvendo soluções com **Node.js** e **Python**, incluindo automações, tratamento de dados e estruturação de documentações técnicas.
 - 🎮 No tempo livre, gosto de focar nos meus treinos, Yoga, jogar (LoL, Brawl Stars, Xadrez) e curtir a companhia do meu gato, Sushi.
 
 ---
@@ -47,6 +47,7 @@
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
 
 ---
 
