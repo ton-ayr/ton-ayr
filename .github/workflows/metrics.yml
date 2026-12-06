@@ -27,7 +27,6 @@ jobs:
         run: |
           git clone https://github.com/jstrieb/github-stats.git /tmp/github-stats
           cd /tmp/github-stats
-          pip install -r requirements.txt
           python3 generate_images.py
           mkdir -p "$GITHUB_WORKSPACE/generated"
           cp -r generated/* "$GITHUB_WORKSPACE/generated/"
